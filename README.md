@@ -1,9 +1,3 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/mark-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/mark.svg">
-  <img alt="colony-g1" src="assets/mark.svg" width="112">
-</picture>
-
 # colony g1
 
 public circom circuit fixtures for [colony.technology](https://colony.technology).
